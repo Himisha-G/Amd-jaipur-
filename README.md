@@ -1,17 +1,103 @@
-# React + Vite
+# 🏥 Smart AI Doctor & Patient Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 🚀 An AI-powered healthcare system that converts patient-described symptoms into structured medical data and manages a smart priority queue for doctors.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Overview
 
-## React Compiler
+This project is a modern healthcare management system that uses **AI (Large Language Models)** to improve how patients and doctors interact.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+It helps:
+- Patients describe symptoms easily  
+- Doctors receive structured and summarized data  
+- Hospitals manage patients based on urgency  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Amd-jaipur-
+## 🧠 Key Features
+
+### 👤 Patient Side
+- Describe symptoms in **any language**
+- AI extracts:
+  - Symptoms  
+  - Severity score (1–10)  
+  - Medical department  
+  - Recommended doctor  
+- Fill basic details and register  
+
+---
+
+### 👨‍⚕️ Doctor Dashboard
+- View **incoming patients (priority-based queue)**
+- Access **previous patients**
+- See **AI-generated summaries**
+- Mark:
+  - Completed  
+  - Needs follow-up  
+
+---
+
+### 🧠 AI Capabilities
+- Multilingual understanding  
+- Intelligent triage system  
+- Automatic clinical summaries  
+- Department classification  
+
+---
+
+## 🚨 Smart Queue System
+
+Patients are prioritized based on:
+
+1. Severity (higher first)  
+2. Arrival time (earlier first)  
+
+### Emergency Handling
+- If severity ≥ 9:
+  - Patient moves to top  
+  - Highlighted as emergency  
+  - Immediate attention  
+
+---
+
+## ⏱️ Additional Features
+
+- Estimated wait time prediction  
+- Patient history tracking  
+- Doctor analytics (patients handled, avg severity)  
+- Follow-up tracking system  
+- AI chat assistant (optional)  
+- Prescription placeholder (future feature)  
+
+---
+
+## 🔄 System Flow
+
+### 🧾 Patient Flow
+Patient Input (any language)
+↓
+AI Processing (LLM)
+↓
+Structured Data (Symptoms, Severity, Department)
+↓
+Patient Registration
+↓
+Added to Smart Queue
+
+
+
+---
+
+### 👨‍⚕️ Doctor Flow
+Doctor Login
+↓
+Dashboard
+↓
+Incoming Patients (Sorted Queue)
+↓
+View AI Summary
+↓
+Treat Patient
+↓
+Mark Completed / Follow-up
