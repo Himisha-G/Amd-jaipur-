@@ -1,0 +1,11 @@
+.card {
+  background-color: var(--color-surface-container-lowest);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  color: var(--color-on-surface);
+  /* "No-Line" Rule: Intentionally no border! */
+}
+
+.card-floating {
+  box-shadow: var(--shadow-ambient);
+}

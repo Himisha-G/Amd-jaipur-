@@ -1,0 +1,116 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.emergency-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--color-error-container);
+  color: var(--color-on-error-container);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-size: 0.9rem;
+}
+
+.em-link {
+  margin-left: auto;
+  color: var(--color-on-error-container);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.patients-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.patient-row-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.patient-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-container-low);
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.patient-row:hover {
+  background-color: var(--color-surface-container);
+}
+
+.emergency-row {
+  background-color: #fff5f5;
+  border-left: 3px solid var(--color-error);
+}
+
+.patient-row-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.patient-row-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.patient-avatar-sm {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container);
+  color: var(--color-on-surface-variant);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.avatar-em {
+  background-color: var(--color-error-container);
+  color: var(--color-on-error-container);
+}
+
+.patient-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+  color: var(--color-on-surface);
+}
+
+.patient-meta {
+  font-size: 0.775rem;
+  color: var(--color-on-surface-variant);
+}
+
+.schedule-row {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding: 0.75rem 0;
+}
+
+.schedule-row + .schedule-row {
+  border-top: 1px solid var(--color-surface-container);
+}
+
+.schedule-time {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  min-width: 65px;
+  padding-top: 0.1rem;
+}
